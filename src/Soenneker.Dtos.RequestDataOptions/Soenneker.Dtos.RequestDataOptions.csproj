@@ -47,6 +47,6 @@
     <ItemGroup>
         <PackageReference Include="Soenneker.Dtos.Filters.ExactMatch" Version="11.0.98" />
         <PackageReference Include="Soenneker.Dtos.Filters.Range" Version="11.0.95" />
-        <PackageReference Include="Soenneker.Dtos.Options.OrderBy" Version="11.0.115" />
+        <PackageReference Include="Soenneker.Dtos.Options.OrderBy" Version="11.0.116" />
     </ItemGroup>
 </Project>
